@@ -1,0 +1,9 @@
+categories:
+  tiles: "https://www.castorama.fr/search?term=tiles"
+  sinks: "https://www.castorama.fr/search?term=sinks"
+  toilets: "https://www.castorama.fr/search?term=toilets"
+  paint: "https://www.castorama.fr/search?term=paint"
+  showers: "https://www.castorama.fr/search?term=showers"
+supplier: "castorama"
+base_url: "https://www.castorama.fr"
+output: "data/materials.json"
